@@ -1,1 +1,1 @@
-Version modifiee depuis branche2
+Version finale apres resolution du conflit
